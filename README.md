@@ -1,6 +1,6 @@
 # Site d’Optimlean Solution – conseil en transformation et performance industrielle
 
-Site statique zéro dépendance (Node.js sert uniquement à générer `dist/`) : **https://USERNAME.github.io/optimlean-solution/** (placeholder le temps que le dépôt et le nom de domaine soient créés).
+Site statique zéro dépendance (Node.js sert uniquement à générer `dist/`) : **[https://frederic-garnier.github.io/](https://frederic-garnier.github.io/)** (placeholder le temps que le dépôt et le nom de domaine soient créés).
 Objectif : **référencement Google** sur le conseil en transformation d’entreprise, l’excellence opérationnelle, la performance industrielle, le Lean management et le management de transition. Lire `AGENTS.md` avant toute modification.
 
 > Positionnement : conseil B2B pour dirigeants et directions industrielles (et non coaching « devenir son propre patron »).
