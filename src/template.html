@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="robots" content="{{robots}}">
+<link rel="canonical" href="{{canonical}}">
+<link rel="icon" href="{{base}}/assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b1c2b">
+<meta property="og:type" content="{{ogtype}}">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="{{name}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{ogimage}}">
+<meta name="twitter:card" content="summary_large_image">
+{{jsonld}}
+<style>{{css}}</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="{{base}}/"><span class="brand-mark" aria-hidden="true"></span><span>OPTIMLEAN<small>SOLUTION</small></span></a>
+<nav aria-label="Navigation principale">
+<a href="{{base}}/#expertises">Expertises</a>
+<a href="{{base}}/a-propos/">À propos</a>
+<a href="{{base}}/faq/">FAQ</a>
+<a class="cta" href="{{base}}/contact/">Contact</a>
+</nav>
+</div>
+</header>
+<main id="main">{{content}}</main>
+<footer class="foot">
+<div class="wrap foot-grid">
+<div>
+<p class="foot-brand"><b>{{name}}</b></p>
+<p class="foot-tag">{{tagline}}</p>
+<p>Conseil en transformation d’entreprise, excellence opérationnelle et Lean management.</p>
+</div>
+<div>
+<p class="foot-title">Expertises</p>
+<ul>
+<li><a href="{{base}}/conseil-transformation-entreprise/">Transformation d’entreprise</a></li>
+<li><a href="{{base}}/excellence-operationnelle-performance-industrielle/">Excellence opérationnelle</a></li>
+<li><a href="{{base}}/management-de-transition/">Management de transition</a></li>
+<li><a href="{{base}}/deploiement-lean-management/">Déploiement du Lean</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-title">Informations</p>
+<ul>
+<li><a href="{{base}}/a-propos/">À propos</a></li>
+<li><a href="{{base}}/faq/">Questions fréquentes</a></li>
+<li><a href="{{base}}/contact/">Contact</a></li>
+<li><a href="{{base}}/mentions-legales/">Mentions légales</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap foot-bottom"><p>© {{year}} {{name}} · {{contactInline}}</p></div>
+</footer>
+</body>
+</html>
